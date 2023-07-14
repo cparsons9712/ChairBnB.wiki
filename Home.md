@@ -85,6 +85,9 @@ Details of a specific spot
 ![image](https://github.com/cparsons9712/ChairBnB/assets/114779120/b35c7228-3830-4049-8ecb-543e4452b51c)
 ![image](https://github.com/cparsons9712/ChairBnB/assets/114779120/f6c3baab-c01b-4c40-ba8b-9c6a5f0d4c48)
 ![image](https://github.com/cparsons9712/ChairBnB/assets/114779120/21609b22-952e-463e-8e0a-a56a00479134)
-![image](https://github.com/cparsons9712/ChairBnB/assets/114779120/d004a75f-2aec-4776-9c95-2b904c04ea82)
+![image](https://github.com/cparsons9712/ChairBnB/assets/114779120/5334edca-2c3c-4f1e-acd3-7a8bc1cb348c)
+![image](https://github.com/cparsons9712/ChairBnB/assets/114779120/60dd7eff-f279-4743-b72d-845c5354c2ca)
+
+
 
 
