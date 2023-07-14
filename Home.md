@@ -14,11 +14,13 @@ https://chair-bnb.onrender.com/
 * PostgreSQL
 * CSS
 * HTML
+* AWS
+* Render
 
 ## Database Schema
 ![dbSchema](https://github.com/cparsons9712/ChairBnB/assets/114779120/fac9df7e-95ae-4ab1-aa24-53d2df05e8ce)
 
-## User Stories & Features
+## Feature List// User Stories
 ### Landing Page
 * As a site visitor or authenticated user, I want to see a list of spots offered for rent with a thumbnail image, location, and price.
 ### Spot Details
@@ -61,4 +63,28 @@ Landing Page with a display of all spots
 Details of a specific spot
 
 ## State
-* Spots: {} 
+* Spots: {All: {[id]: spot}, Current: {}, Reviews:{[id]:review}, Users: {}}
+* Session: {user:{}} 
+
+## COMPONENTS
+* LoginFormModal
+* Navigation
+* SignUpFormModal
+* UserInfoModal
+* CreateSpotForm
+* DeleteReviewForm
+* DeleteSpotModal
+* LandingPage
+* PostReviewModal
+* Spot Details
+* SpotManagement
+* SpotReviews
+* UpdateSpot
+
+## ScreenShots
+![image](https://github.com/cparsons9712/ChairBnB/assets/114779120/b35c7228-3830-4049-8ecb-543e4452b51c)
+![image](https://github.com/cparsons9712/ChairBnB/assets/114779120/f6c3baab-c01b-4c40-ba8b-9c6a5f0d4c48)
+![image](https://github.com/cparsons9712/ChairBnB/assets/114779120/21609b22-952e-463e-8e0a-a56a00479134)
+![image](https://github.com/cparsons9712/ChairBnB/assets/114779120/d004a75f-2aec-4776-9c95-2b904c04ea82)
+
+
